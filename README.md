@@ -31,7 +31,6 @@ Then, once each:
 2. `/pstack:setup-pstack` picks pstack's models and reasoning budget.
 3. `/mattpocock-skills:setup-matt-pocock-skills`, run once in each repo where you use Matt's skills.
 
-The repo is private, so Claude Code needs GitHub access to it (`gh auth login`, or a `GITHUB_TOKEN` for background updates).
 
 ## How the overlaps are settled
 
