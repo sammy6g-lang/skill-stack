@@ -1,0 +1,7 @@
+{
+  "name": "stack-router",
+  "version": "0.1.0",
+  "description": "Routes each task to one owner across gstack, mattpocock-skills, pstack and andrej-karpathy-skills.",
+  "author": { "name": "sammy6g-lang" },
+  "license": "MIT"
+}

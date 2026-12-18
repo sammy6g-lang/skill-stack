@@ -1,0 +1,34 @@
+{
+  "name": "skill-stack",
+  "description": "One marketplace for four agent-skill collections: gstack, Matt Pocock's skills, pstack and the Karpathy guidelines, plus a router skill that picks one owner when they overlap.",
+  "owner": {
+    "name": "sammy6g-lang"
+  },
+  "plugins": [
+    {
+      "name": "stack-router",
+      "source": "./plugins/stack-router",
+      "description": "Decides which of the four skill collections handles a task, so overlapping skills (review, TDD, grilling, teach, retro) don't compete."
+    },
+    {
+      "name": "andrej-karpathy-skills",
+      "source": { "source": "github", "repo": "multica-ai/andrej-karpathy-skills" },
+      "description": "Always-on coding guidelines from Karpathy's notes on LLM coding pitfalls: think before coding, simplicity first, surgical changes, goal-driven execution."
+    },
+    {
+      "name": "mattpocock-skills",
+      "source": { "source": "github", "repo": "mattpocock/skills" },
+      "description": "Matt Pocock's small, composable engineering skills: grilling, to-spec, to-tickets, TDD, diagnosing bugs, domain modelling."
+    },
+    {
+      "name": "pstack",
+      "source": { "source": "git-subdir", "url": "cursor/plugins", "path": "harness/pstack/claude-code" },
+      "description": "poteto's rigorous engineering workflows, driven by /pstack:poteto-mode, plus principles, interrogate and unslop."
+    },
+    {
+      "name": "gstack",
+      "source": { "source": "git-subdir", "url": "garrytan/gstack", "path": "plugins/gstack" },
+      "description": "Installer for Garry Tan's gstack: /office-hours, /review, /qa, /gstack-ship and the destructive-command guard. Run /gstack:gstack-setup once after installing."
+    }
+  ]
+}
